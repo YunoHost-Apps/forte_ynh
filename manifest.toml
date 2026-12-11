@@ -7,7 +7,7 @@ name = "Forte"
 description.en = "open source ActivityPub/fediverse server"
 description.fr = "Serveur ActivityPub/fediverse open source"
 
-version = "26.12.3~ynh1"
+version = "26.12.11~ynh1"
 
 maintainers = ["Papa Dragon"]
 
@@ -54,8 +54,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://codeberg.org/fortified/forte/archive/v26.12.3.tar.gz"
-        sha256 = "96a356096fbe0b6ccb7cf3553875967dfae20430609c992c3425edc4b158b1f9"
+        url = "https://codeberg.org/fortified/forte/archive/7dc65f3d13508a87f6f6e74202717b33bb1c4bf2.tar.gz"
+        sha256 = "06526d9a1a8d4e4cf72dbcf9bd425b26c082c17765cfa2c6547c3bdd6dcb02cb"
         autoupdate.strategy = "latest_forgejo_tag"
         autoupdate.version_regex = "^v(.*)$"
 
@@ -85,4 +85,4 @@ ram.runtime = "50M"
     type = "mysql"
 
     [resources.composer]
-    version = "2.10.3"
+    version = "2.11.4"
