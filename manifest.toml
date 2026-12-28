@@ -54,8 +54,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://codeberg.org/fortified/forte/archive/d17766d1950ab1ba5a8fa28d65507adf0953f080.tar.gz"
-        sha256 = "d8a0427bb6df1f041269d96bb8804b2e559f4160f4546f23f610374d6c45097b"
+        url = "https://codeberg.org/fortified/forte/archive/6b5941281e60c6afca6e9900dec59b917f8b702a.tar.gz"
+        sha256 = "065fe08f5e7f6a13fd0e71f65c3d2db282a0b380f51c16eb5f96c90e2001c087"
         autoupdate.strategy = "latest_forgejo_tag"
         autoupdate.version_regex = "^v(.*)$"
 
