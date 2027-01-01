@@ -12,7 +12,7 @@ version = "26.12.31~ynh1"
 maintainers = ["Papa Dragon"]
 
 [upstream]
-license = "MIT License"
+license = "MIT"
 code = "https://codeberg.org/fortified/forte"
 
 [integration]
