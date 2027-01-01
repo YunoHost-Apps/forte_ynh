@@ -7,12 +7,12 @@ name = "Forte"
 description.en = "open source ActivityPub/fediverse server"
 description.fr = "Serveur ActivityPub/fediverse open source"
 
-version = "26.12.30~ynh1"
+version = "26.12.31~ynh1"
 
 maintainers = ["Papa Dragon"]
 
 [upstream]
-license = "Unlicense"
+license = "MIT"
 code = "https://codeberg.org/fortified/forte"
 
 [integration]
@@ -54,8 +54,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://codeberg.org/fortified/forte/archive/v26.12.30.tar.gz"
-        sha256 = "628e7a3b752d59b588995e449824da8b3cd1837b407f508bac34a0486b5778a4"
+        url = "https://codeberg.org/fortified/forte/archive/5e5082967efae7bacc45517c6f62b470baeb7752.tar.gz"
+        sha256 = "4f44890c0034ebf5eea4f8f5a11679655be0075bc81745e7ea9972a8f6d03525"
         autoupdate.strategy = "latest_forgejo_tag"
         autoupdate.version_regex = "^v(.*)$"
 
